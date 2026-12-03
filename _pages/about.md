@@ -31,9 +31,9 @@ I am currently a **Research Fellow** at the Institute of Data Science, **<a href
 
 ### 💡 Research Interests
 - **AI Security & Data Privacy** 🔐  
-- **Machine Unlearning** 🧹  
-- **Adversarial Attacks & Defense** ⚔️  
-- **Trustworthy Generative AI** 🛡️
+- **Generative AI Unlearning** 🧹  
+- **Trustworthy Generative AI** 🛡️  
+- **Embodied AI Security** 🤖
 
 
 <!-- <span style="font-size: 18px; font-weight: bold;">💡 Research Interests:</span>
