@@ -225,6 +225,11 @@ ul.task-list input[type="checkbox"] {
       }
     }
   }
+
+  // Keep list bullets from running into the floated profile photo
+  .profile ~ .clearfix ul {
+    display: flow-root;
+  }
 }
 
 .post-description {
